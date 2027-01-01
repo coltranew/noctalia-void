@@ -3,9 +3,9 @@
 # Version is 0.0.<commit date> (no "+": GitHub renames release assets with
 # special characters) so a future real 0.1.0 release still sorts as newer.
 pkgname=xdg-desktop-portal-umbriel
-version=0.0.20261201
+version=0.0.20270101
 revision=1
-_commit=f3803323d16fb61b64784444e7c97047c50cd718
+_commit=623b755610078a91aa2a42aeb190079164a393f0
 build_style=meson
 # picker: share-picker dialog for choosing a screen/window, built on the
 # noctalia-ui copy bundled in lib/ (upstream dropped GTK4; option is boolean)
@@ -22,7 +22,7 @@ maintainer="cwillsey06 <cwillsey06@users.noreply.github.com>"
 license="MIT"
 homepage="https://github.com/noctalia-dev/xdg-desktop-portal-umbriel"
 distfiles="https://github.com/noctalia-dev/xdg-desktop-portal-umbriel/archive/${_commit}.tar.gz"
-checksum=4da09d7d5b1cb77ad31bc218284bb0d2b48f295003d2cb50c85217b6be972c50
+checksum=d6d3b688d476c854edc4feb89ec37014a79a4da4fcc5c6ce2158d4788ceca496
 
 post_install() {
 	rm -rf ${DESTDIR}/usr/lib/systemd

@@ -4,9 +4,9 @@
 # 0.0.<date> (no "+": GitHub renames release assets with special characters)
 # so a future real 0.1.0 release still sorts as newer.
 pkgname=umbriel
-version=0.0.20261117
+version=0.0.20270101
 revision=1
-_commit=d1329334efd85adbb8990ee8af0fd805f34951a4
+_commit=89aa49b28e6d9b8744a72d83717bf0ae1634a117
 archs="x86_64* aarch64*"
 build_style=meson
 configure_args="--buildtype=release -Dtests=disabled -Dharness=disabled
@@ -24,7 +24,7 @@ maintainer="cwillsey06 <cwillsey06@users.noreply.github.com>"
 license="MIT"
 homepage="https://github.com/noctalia-dev/umbriel"
 distfiles="https://github.com/noctalia-dev/umbriel/archive/${_commit}.tar.gz"
-checksum=f7b8f90648d497943d13561be79f804f71cd514c766015d79182bba831b10b35
+checksum=de80aa4b2ecdc6d9f2cc60002587a63341429e9d25de6fe78f55f54053682492
 
 if [ "$XBPS_TARGET_LIBC" = glibc ]; then
 	makedepends+=" jemalloc-devel"
